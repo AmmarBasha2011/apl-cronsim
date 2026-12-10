@@ -1,0 +1,20 @@
+{
+  "name": "cronsim",
+  "package": "cronsim",
+  "version": "1.0.0",
+  "title": "مكتبة cronsim للغة APL",
+  "description": "مكتبة cronsim للغة APL. كلمات عربية للغة APL تلف حزمة cronsim.",
+  "entry": "cronsim_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cronsim"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cronsim"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cronsim"
+}
