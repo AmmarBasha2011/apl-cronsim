@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة cronsim للغة APL
 
 مكتبة cronsim للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cronsim`.
